@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar> <!-- Adds a back button for back navigation -->
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    <ion-title>Update Status</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list> <!-- List of different emotions-->
+    <ion-radio-group [(ngModel)]="status">
+      <ion-item>
+        <ion-label>Happy</ion-label>
+        <ion-radio slot="end" value="Happy"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Sad</ion-label>
+        <ion-radio slot="end" value="Sad"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Energetic</ion-label>
+        <ion-radio slot="end" value="Energetic"></ion-radio>
+      </ion-item>
+      <ion-item>
+        <ion-label>Lazy</ion-label>
+        <ion-radio slot="end" value="Lazy"></ion-radio>
+      </ion-item>
+    </ion-radio-group>
+  </ion-list> <!-- Calls save status to save to storage -->
+  <ion-button (click)="saveStatus()">Save!</ion-button>
+</ion-content>
